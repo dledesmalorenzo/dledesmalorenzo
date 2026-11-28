@@ -30,7 +30,15 @@ i like things that are quiet, clear and well made. code included.
 
 ## tools
 
-<img src="skills.svg" alt="python, pandas, sql, jupyter, matplotlib, streamlit, google analytics 4, vs code, git, github" width="100%">
+![python](https://img.shields.io/badge/python-FFFFFF?style=for-the-badge&logo=python&logoColor=3776AB)
+![pandas](https://img.shields.io/badge/pandas-FFFFFF?style=for-the-badge&logo=pandas&logoColor=150458)
+![sqlite](https://img.shields.io/badge/sqlite-FFFFFF?style=for-the-badge&logo=sqlite&logoColor=003B57)
+![jupyter](https://img.shields.io/badge/jupyter-FFFFFF?style=for-the-badge&logo=jupyter&logoColor=F37626)
+![matplotlib](https://img.shields.io/badge/matplotlib-FFFFFF?style=for-the-badge)
+![streamlit](https://img.shields.io/badge/streamlit-FFFFFF?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![google analytics](https://img.shields.io/badge/google_analytics-FFFFFF?style=for-the-badge&logo=googleanalytics&logoColor=E37400)
+![git](https://img.shields.io/badge/git-FFFFFF?style=for-the-badge&logo=git&logoColor=F05032)
+![github](https://img.shields.io/badge/github-FFFFFF?style=for-the-badge&logo=github&logoColor=181717)
 
 </div>
 
