@@ -48,8 +48,10 @@ i like things that are quiet, clear and well made. code included.
 
 if you're into data, marketing or ai, i'd like to hear from you.
 
-[![linkedin](https://img.shields.io/badge/linkedin-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=F2EBDD)](https://www.linkedin.com/in/daniel-ledesma-lorenzo-770a72267/)
-[![x](https://img.shields.io/badge/x-1A1A1A?style=for-the-badge&logo=x&logoColor=F2EBDD)](https://x.com/dwtz_)
-[![mail](https://img.shields.io/badge/mail-1A1A1A?style=for-the-badge&logo=gmail&logoColor=F2EBDD)](mailto:d.ledesma.lorenzo@gmail.com)
+<div align="center">
 
-<div align="center"><sub>one query at a time.</sub></div>
+linkedin x mail
+
+<sub>one query at a time.</sub>
+
+</div>
