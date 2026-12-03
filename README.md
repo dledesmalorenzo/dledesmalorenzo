@@ -22,7 +22,7 @@ i like things that are quiet, clear and well made. code included.
 
 ## projects
 
-a personal finance app i'm building from scratch. html, css and javascript, data stays on your phone. &nbsp; <a href="[URL-DE-LA-APP](https://tradewind-ledger-app.vercel.app)"><img src="tradewind-ledger.svg" alt="tradewind ledger" height="28" align="absmiddle"></a>
+<a href="[URL-DE-LA-APP](https://tradewind-ledger-app.vercel.app)"><img src="tradewind-ledger.svg" alt="tradewind ledger" height="28" align="absmiddle"></a> &nbsp; a personal finance app i'm building from scratch. html, css and javascript, data stays on your phone.
 
 ---
 
