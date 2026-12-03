@@ -22,7 +22,9 @@ i like things that are quiet, clear and well made. code included.
 
 ## projects
 
-**tradewind ledger** — a personal finance app i'm building from scratch. html, css and javascript, data stays on your phone.
+<a href="URL-DE-LA-APP"><img src="tradewind-ledger.svg" alt="tradewind ledger" height="28"></a>
+
+a personal finance app i'm building from scratch. html, css and javascript, data stays on your phone.
 
 ---
 
@@ -55,5 +57,7 @@ if you're into data, marketing or ai, i'd like to hear from you.
 [![mail](https://img.shields.io/badge/mail-1A1A1A?style=for-the-badge&logo=gmail&logoColor=F2EBDD)](mailto:d.ledesma.lorenzo@gmail.com)
 
 <sub>one query at a time.</sub>
+
+</div>
 
 </div>
